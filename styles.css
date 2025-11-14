@@ -1,0 +1,184 @@
+.slideshow-container {
+    position: relative;   /*елементите с позиция absolute ще се позиционират спрямо него*/
+    max-width: 60%;
+    height: 400px;
+    margin: 20px auto;  
+    overflow: hidden;   /* закрива съдържанието зад контейнера */
+    background-color: #000;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.slide {
+    display: none;      /*скрива слайдовете по подразбиране*/
+    position: absolute;   /*позволява подравняване на елементи върху родителския контейнер*/
+    width: 100%;
+    height: 100%;
+    text-align: center;
+}
+
+.slide-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+form {
+    background: transparent; /* Запазва прозрачен фон */
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 20px auto;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+form h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    color: #d14905;
+}
+
+form label {
+    display: block;
+    text-align: left;
+    margin: 10px 0 5px;
+}
+
+form input{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+form button[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    background: #ff7f27;
+    color: white;
+    cursor: pointer !important;  /* ръчичка */
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+form button[type="submit"]:hover {
+    background: #d14905;  
+    transform: scale(1.02);
+}
+
+
+
+
+/* Стилове за <article> */
+.promo {
+    margin: 20px auto;
+    max-width: 80%; 
+    text-align: center;
+    font-family: 'Dancing Script', cursive;
+}
+
+.promo h4 {
+    color: #3d2013; 
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.0em; 
+    background: #ffffff; 
+    padding: 5px 8px; 
+    border-radius: 6px; 
+    display: inline-block; 
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
+    margin-top: 35px;
+    margin-bottom: 1px;
+}
+
+/* Стилове за контактите */
+.promo h2 {
+    color: #806051; 
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.3em; 
+    background: #ffffff; 
+    padding: 5px 8px; 
+    border-radius: 6px;
+    display: inline-block; 
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
+    margin-top: 12px; 
+}
+/* Контейнер за текст и изображение */
+.text-with-image {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;   /*разпредели пространството между елементите по оста*/
+    max-width: 80%;
+    margin: 20px auto;
+    gap: 20px; 
+}
+
+.left-image {
+    flex: 1;
+    max-width: 40%;
+    height: auto;
+    border-radius: 10px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+}
+
+.right-text {
+    flex: 2;    /*елементът заема 2 пъти повече свободно пространство в контейнера в сравнение с елементите със стойност 1*/
+    text-align: justify;  
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3em; 
+    font-style: italic; 
+    line-height: 1.5;
+    color: #003366;
+    background: #fed5c2;
+    word-spacing: -0.05em;   
+    padding: 20px; 
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+}
+
+.right-text p {
+    margin: 0;
+    padding: 0; 
+    background: transparent; 
+    border-radius: 0; 
+    box-shadow: none; 
+}
+
+.alert.success{
+  background:#e6ffed; border:1px solid #b7f5c5; color:#135b2f;
+  padding:14px 16px; border-radius:10px;
+}
+.alert.error{
+  background:#ffeaea; border:1px solid #f5b7b7; color:#7b1e1e;
+  padding:14px 16px; border-radius:10px;
+}
+.btn-pay{
+  display:inline-block; margin-top:8px; padding:10px 16px;
+  background:#0d6efd; color:#fff; border-radius:8px; text-decoration:none;
+}
+.btn-pay:hover{ filter:brightness(0.95); }
+
+/*За да не се закрива съобщението*/
+.notice-fixed{
+  position: fixed; top: 12px; left: 50%; transform: translateX(-50%);
+  background: #e6ffed; border: 1px solid #b7f5c5; color:#135b2f;
+  padding: 10px 14px; border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,.15);
+  display: flex; gap: 12px; align-items: center; z-index: 100000;
+  max-width: 90%;font-family: Arial, sans-serif; font-size:14px;
+}
+.notice-fixed .btn-pay{
+  background:#0d6efd; color:#fff; text-decoration:none;
+  padding:8px 12px; border-radius:8px;
+}
+.notice-fixed .btn-pay:hover{ filter: brightness(.95); }
+.notice-fixed .notice-close{
+  background: transparent; border: 0; font-size: 18px; line-height: 1;
+  cursor: pointer; opacity: .6;
+}
